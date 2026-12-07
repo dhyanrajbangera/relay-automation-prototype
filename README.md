@@ -36,9 +36,9 @@ The contact form validates the fields and prepares a message locally. It never s
 
 ## Deploy to GitHub Pages
 
-This is a root-relative static site with no build step. In the repository, open **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/(root)`, then save. GitHub Pages will serve `index.html`; `404.html` provides the not-found page.
+The site deploys automatically with GitHub Actions whenever code is pushed to `main`. The workflow in `.github/workflows/deploy-pages.yml` publishes the static site files from the repository root; no package install or build step is needed. GitHub Pages is configured to use GitHub Actions as its publishing source. The workflow can also be started manually from the Actions tab. `404.html` provides the not-found page.
 
-Expected project URL: <https://dhyanrajbangera.github.io/relay-automation-prototype/>.
+Live project URL: <https://dhyanrajbangera.github.io/relay-automation-prototype/>.
 
 ## Structure
 
