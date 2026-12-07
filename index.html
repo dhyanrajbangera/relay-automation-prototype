@@ -20,6 +20,7 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
       <div class="header-inner">
@@ -61,10 +62,10 @@
       <section class="solutions section-wrap section-pad" id="solutions">
         <div class="section-heading reveal"><div><p class="eyebrow">CAPABILITIES &amp; CONCEPTS</p><h2>Make the everyday<br /><span>work better.</span></h2></div><p>These are the problems I’m exploring through prototypes. Each starts with a real operational need and a deliberately small first step.</p></div>
         <div class="solution-grid">
-          <article class="solution-card reveal"><span class="card-index">01</span><span class="solution-icon support-icon" aria-hidden="true">◌</span><h3>AI customer support</h3><p>Answer common questions, understand incoming enquiries, and route conversations that need a person.</p><div class="tag-row"><span>FAQ assistant</span><span>Intent routing</span></div></article>
-          <article class="solution-card reveal"><span class="card-index">02</span><span class="solution-icon lead-icon" aria-hidden="true">↗</span><h3>Lead management</h3><p>Capture new interest, organize follow-up, and keep the next action clear for a small team.</p><div class="tag-row"><span>Lead capture</span><span>Follow-up</span></div></article>
-          <article class="solution-card reveal"><span class="card-index">03</span><span class="solution-icon workflow-icon" aria-hidden="true">⌘</span><h3>Workflow automation</h3><p>Reduce repetitive admin by moving information between the tools a business already uses.</p><div class="tag-row"><span>Data sync</span><span>Notifications</span></div></article>
-          <article class="solution-card reveal"><span class="card-index">04</span><span class="solution-icon insight-icon" aria-hidden="true">▥</span><h3>Business intelligence</h3><p>Turn scattered operational data into clear summaries that help people decide what to do next.</p><div class="tag-row"><span>Reporting</span><span>Insights</span></div></article>
+          <article class="solution-card reveal"><span class="card-index">01</span><span class="solution-icon support-icon" aria-hidden="true">◌</span><h3>AI customer support</h3><p>Answer common questions, understand incoming enquiries, and route conversations that need a person.</p><div class="tag-row"><span>FAQ assistant</span><span>Intent routing</span></div><a class="card-link" href="#chat-project">Try the support demo <span aria-hidden="true">↗</span></a></article>
+          <article class="solution-card reveal"><span class="card-index">02</span><span class="solution-icon lead-icon" aria-hidden="true">↗</span><h3>Lead management</h3><p>Capture new interest, organize follow-up, and keep the next action clear for a small team.</p><div class="tag-row"><span>Lead capture</span><span>Follow-up</span></div><a class="card-link" href="#leads-project">Try the lead demo <span aria-hidden="true">↗</span></a></article>
+          <article class="solution-card reveal"><span class="card-index">03</span><span class="solution-icon workflow-icon" aria-hidden="true">⌘</span><h3>Workflow automation</h3><p>Reduce repetitive admin by moving information between the tools a business already uses.</p><div class="tag-row"><span>Data sync</span><span>Notifications</span></div><a class="card-link" href="#builder-project">Try the workflow demo <span aria-hidden="true">↗</span></a></article>
+          <article class="solution-card reveal"><span class="card-index">04</span><span class="solution-icon insight-icon" aria-hidden="true">▥</span><h3>Business intelligence</h3><p>Turn scattered operational data into clear summaries that help people decide what to do next.</p><div class="tag-row"><span>Reporting</span><span>Insights</span></div><a class="card-link" href="#contact">Discuss an idea <span aria-hidden="true">↗</span></a></article>
         </div>
         <p class="section-footnote"><span aria-hidden="true">i</span> Capability areas and prototypes only. No client deployments or business results are claimed.</p>
       </section>
@@ -73,7 +74,7 @@
         <div class="section-wrap section-pad lab-wrap">
           <div class="section-heading lab-heading reveal"><div><p class="eyebrow">INTERACTIVE PROJECT LAB</p><h2>Ideas you can<br /><span>actually try.</span></h2></div><p>Three small, working prototypes. Every interaction uses simulated data in your browser; none connects to a real business system.</p></div>
 
-          <section class="lab-project chat-project reveal" aria-labelledby="chat-title">
+          <section class="lab-project chat-project reveal" id="chat-project" aria-labelledby="chat-title">
             <div class="project-intro"><div class="project-count">01 <span>/ 03</span></div><div><p class="project-kicker">CUSTOMER SUPPORT</p><h3 id="chat-title">A calmer first response.</h3><p>Ask the sample assistant a question about a fictional repair shop. It uses a small local FAQ and hands unknown questions back to a person.</p></div></div>
             <div class="prototype-panel chat-panel">
               <div class="panel-heading"><div class="business-avatar" aria-hidden="true">N</div><div class="business-meta"><strong>Northstar Repair</strong><span><i></i> Sample business · assistant online</span></div><button class="icon-button" id="reset-chat" type="button" aria-label="Reset conversation" title="Reset conversation">↺</button></div>
@@ -84,7 +85,7 @@
             </div>
           </section>
 
-          <section class="lab-project leads-project reveal" aria-labelledby="leads-title">
+          <section class="lab-project leads-project reveal" id="leads-project" aria-labelledby="leads-title">
             <div class="project-intro"><div class="project-count">02 <span>/ 03</span></div><div><p class="project-kicker">LEAD MANAGEMENT</p><h3 id="leads-title">Keep every next step visible.</h3><p>Add and organize sample leads. Search, filter, edit, or update a status. Changes persist in this browser only.</p></div></div>
             <div class="prototype-panel leads-panel">
               <div class="dashboard-top"><div><span class="dashboard-label">SAMPLE PIPELINE</span><h4>Lead overview</h4></div><button class="button button-small" id="add-lead-button" type="button"><span aria-hidden="true">＋</span> Add lead</button></div>
@@ -95,7 +96,7 @@
             </div>
           </section>
 
-          <section class="lab-project builder-project reveal" aria-labelledby="builder-title">
+          <section class="lab-project builder-project reveal" id="builder-project" aria-labelledby="builder-title">
             <div class="project-intro"><div class="project-count">03 <span>/ 03</span></div><div><p class="project-kicker">WORKFLOW BUILDER</p><h3 id="builder-title">Design the handoff.</h3><p>Arrange a trigger, condition, and action into a simple workflow. Add or remove stages, then run a simulation and inspect the execution log.</p></div></div>
             <div class="prototype-panel builder-panel">
               <div class="builder-top"><div><span class="dashboard-label">VISUAL WORKFLOW</span><strong>New enquiry routing</strong></div><span class="builder-status" id="builder-status"><i></i> Ready</span></div>
@@ -142,6 +143,7 @@
     </dialog>
 
     <footer class="site-footer"><a class="brand" href="#home"><span class="brand-symbol" aria-hidden="true">R</span><span>RELAY<span class="brand-period">.</span></span></a><span>Independent project by Dhyan Raj Bangera</span><a href="#home">Back to top ↑</a></footer>
+    <a class="scroll-top" href="#home" aria-label="Scroll back to top"><span aria-hidden="true">↑</span></a>
     <script type="module" src="js/main.js"></script>
   </body>
 </html>
