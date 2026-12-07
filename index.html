@@ -3,103 +3,145 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#f4f4ef" />
-    <meta name="description" content="Relay is a personal concept project by Dhyan Raj Bangera exploring thoughtful automation for independent service businesses." />
+    <meta name="theme-color" content="#101116" />
+    <meta name="description" content="Relay is Dhyan Raj Bangera's independent project exploring practical AI automation, lead management, and human-centered workflows for local businesses." />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Relay — Thoughtful automation for small teams" />
-    <meta property="og:description" content="A personal project exploring how simple automations can give independent businesses more room for good work." />
-    <title>Relay — Thoughtful automation for small teams</title>
+    <meta property="og:title" content="Relay — AI automation & workflow engineering" />
+    <meta property="og:description" content="Independent prototypes for smarter customer support, lead management, and business workflows." />
+    <meta property="og:image" content="https://dhyanrajbangera.github.io/relay-automation-prototype/social-preview.svg" />
+    <meta property="og:url" content="https://dhyanrajbangera.github.io/relay-automation-prototype/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="author" content="Dhyan Raj Bangera" />
+    <title>Relay — AI automation &amp; workflow engineering</title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
       <div class="header-inner">
-        <a class="brand" href="#top" aria-label="Relay home"><span class="brand-mark" aria-hidden="true">↗</span> relay<span class="brand-period">.</span></a>
-        <nav class="main-nav" aria-label="Main navigation">
-          <a href="#approach">Approach</a>
-          <a href="#demo">Interactive demo</a>
-          <a class="nav-link" href="https://github.com/dhyanrajbangera/relay-automation-prototype" target="_blank" rel="noreferrer">View source <span aria-hidden="true">↗</span></a>
+        <a class="brand" href="#home" aria-label="Relay home"><span class="brand-symbol" aria-hidden="true">R</span><span>RELAY<span class="brand-period">.</span></span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><span></span><span></span></button>
+        <nav class="main-nav" id="primary-nav" aria-label="Main navigation">
+          <a href="#home">Home</a><a href="#solutions">Solutions</a><a href="#projects">Projects</a><a href="#process">How it works</a><a href="#about">About</a><a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
         </nav>
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation"><span></span><span></span></button>
       </div>
-      <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
-        <a href="#approach">Approach</a><a href="#demo">Interactive demo</a><a href="https://github.com/dhyanrajbangera/relay-automation-prototype" target="_blank" rel="noreferrer">View source ↗</a>
-      </nav>
     </header>
 
     <main id="main">
-      <section class="hero wrap" id="top">
-        <div class="hero-copy">
-          <p class="eyebrow"><span class="eyebrow-line"></span> A PERSONAL PROJECT BY DHYAN RAJ BANGERA</p>
-          <h1>Good service,<br /><span>without the busywork.</span></h1>
-          <p class="hero-lede">Relay is a concept for making the small, repeatable tasks around customer service feel a little easier. Fewer missed enquiries. Less copy and paste. People still in control.</p>
-          <div class="hero-actions"><a class="button button-dark" href="#demo">Try the interactive demo <span aria-hidden="true">↓</span></a><a class="text-link" href="#approach">Explore the idea <span aria-hidden="true">↗</span></a></div>
-          <div class="project-note"><span class="note-dot"></span><span>Independent portfolio project <span class="note-divider">·</span> Prototype, not a live service</span></div>
+      <section class="hero section-wrap" id="home">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="eyebrow-pip"></span> INDEPENDENT AUTOMATION ENGINEERING</p>
+          <h1>Less repetitive work.<br /><span>More room to grow.</span></h1>
+          <p class="hero-lede">I build intelligent automation systems that help businesses handle leads, customer conversations, and everyday workflows more efficiently.</p>
+          <div class="hero-actions"><a class="button button-primary" href="#projects">Explore projects <span aria-hidden="true">↓</span></a><a class="button button-quiet" href="#contact">Discuss an idea <span aria-hidden="true">↗</span></a></div>
+          <div class="hero-caption"><span class="caption-rule"></span><span>Independent student developer · prototypes with a human in the loop</span></div>
         </div>
-        <div class="hero-visual" aria-label="Illustration showing a customer enquiry moving through a review-first workflow">
-          <div class="visual-header"><span>THE RELAY LOOP</span><span>01 — 03</span></div>
-          <div class="flow-card inquiry"><span class="card-icon icon-sun" aria-hidden="true">✳</span><div><span class="card-kicker">INCOMING ENQUIRY</span><strong>“Could I book for Friday?”</strong><small>Website form · just now</small></div><span class="pulse" aria-hidden="true"></span></div>
-          <div class="flow-line"><span></span></div>
-          <div class="flow-card route"><span class="card-icon icon-blue" aria-hidden="true">↗</span><div><span class="card-kicker">ROUTED FOR CONTEXT</span><strong>Availability checked</strong><small>Calendar · business rules</small></div><span class="check" aria-hidden="true">✓</span></div>
-          <div class="flow-line flow-line-short"><span></span></div>
-          <div class="flow-card reply"><span class="card-icon icon-green" aria-hidden="true">✦</span><div><span class="card-kicker">HUMAN REVIEW</span><strong>Reply ready to approve</strong><small>Nothing sent without a person</small></div><span class="review-pill">REVIEW</span></div>
-          <div class="visual-orbit" aria-hidden="true"></div>
-          <div class="visual-caption"><span class="caption-star">✳</span> Useful by design.<br />Human by default.</div>
-        </div>
-      </section>
 
-      <div class="signal-bar" aria-label="Project principles"><div class="signal-inner"><span>START WITH A REAL BOTTLENECK</span><i aria-hidden="true">✳</i><span>CONNECT THE TOOLS YOU HAVE</span><i aria-hidden="true">✳</i><span>KEEP A HUMAN IN CONTROL</span><i aria-hidden="true">✳</i><span>START WITH A REAL BOTTLENECK</span></div></div>
-
-      <section class="approach wrap section-space" id="approach">
-        <div class="section-meta"><p class="eyebrow">THE IDEA</p><span>01 / APPROACH</span></div>
-        <div class="approach-content"><h2>Small teams need<br />breathing room, not<br />another dashboard.</h2><p class="section-intro">The best first automation is usually quiet: a useful follow-up, a clean handoff, or one less task to repeat. Relay explores how to make that feel practical, transparent, and easy to trust.</p></div>
-      </section>
-
-      <section class="principles wrap" aria-label="Relay project principles">
-        <article class="principle-card principle-lime"><div class="principle-top"><span>01 / CAPTURE</span><span class="principle-icon" aria-hidden="true">↗</span></div><h3>Catch the<br />right details.</h3><p>Gather what the team needs from the first enquiry, then put it where someone can act on it.</p><div class="chip-row"><span>Forms</span><span>Lead routing</span><span>Bookings</span></div></article>
-        <article class="principle-card principle-stone"><div class="principle-top"><span>02 / CONNECT</span><span class="principle-icon" aria-hidden="true">⌘</span></div><h3>Make tools<br />work together.</h3><p>Move information between a form, calendar, and customer record without adding another place to check.</p><div class="chip-row"><span>Calendar</span><span>CRM</span><span>Workflows</span></div></article>
-        <article class="principle-card principle-ink"><div class="principle-top"><span>03 / REVIEW</span><span class="principle-icon" aria-hidden="true">✳</span></div><h3>Keep people<br />in the loop.</h3><p>Automate the routine steps. Give the team context, a clear next action, and the final say.</p><div class="chip-row"><span>Human review</span><span>Clear handoff</span></div></article>
-      </section>
-
-      <section class="workflow wrap section-space">
-        <div class="workflow-heading"><div><p class="eyebrow">A BETTER DEFAULT</p><h2>Automation<br />with a handrail.</h2></div><p>Useful systems should make it easier to do the right thing, even when the day gets busy.</p></div>
-        <div class="workflow-steps"><article><span class="step-number">01</span><div><h3>Listen for the snag</h3><p>Find one task that is repeated, delayed, or easy to lose.</p></div><span class="step-mark" aria-hidden="true">↘</span></article><article><span class="step-number">02</span><div><h3>Map the smallest fix</h3><p>Keep the existing tools and agree where a person needs to review.</p></div><span class="step-mark" aria-hidden="true">↘</span></article><article><span class="step-number">03</span><div><h3>Make the handoff clear</h3><p>Show what happened, what needs attention, and what can wait.</p></div><span class="step-mark" aria-hidden="true">↗</span></article></div>
-      </section>
-
-      <section class="demo-section" id="demo">
-        <div class="demo-grid wrap">
-          <div class="demo-copy"><p class="eyebrow">A SMALL, WORKING PROTOTYPE</p><h2>See the handoff<br />before it happens.</h2><p>Choose a sample enquiry and Relay will show a first-draft reply for a person to review. The demo runs in your browser. It does not use AI, send messages, or save what you select.</p><div class="demo-caption"><span class="demo-caption-icon" aria-hidden="true">✳</span><span>Made to demonstrate the idea,<br /><strong>not to pretend it is a live integration.</strong></span></div></div>
-          <div class="demo-panel">
-            <div class="panel-top"><div class="panel-brand"><span class="panel-brand-mark" aria-hidden="true">↗</span><span>RELAY / DEMO</span></div><span class="local-badge"><span></span> LOCAL ONLY</span></div>
-            <form id="demo-form" class="demo-form">
-              <label for="scenario">Choose an example enquiry</label>
-              <select id="scenario" name="scenario"><option value="booking">A customer wants to book a service</option><option value="quote">A new lead asks for a quote</option><option value="hours">A customer asks about opening hours</option></select>
-              <button class="button button-lime" type="submit">Draft a sample reply <span aria-hidden="true">↗</span></button>
-            </form>
-            <div class="reply-preview" id="reply-preview" aria-live="polite" aria-atomic="true" hidden>
-              <div class="preview-heading"><span class="preview-check" aria-hidden="true">✓</span><div><span class="card-kicker">DRAFT READY FOR REVIEW</span><strong id="reply-title">A booking enquiry</strong></div><span class="draft-badge">DRAFT</span></div>
-              <p id="reply-copy"></p>
-              <div class="review-footer"><span>Next step</span><strong>Check details, then approve or edit</strong></div>
-            </div>
-            <p class="privacy-note"><span aria-hidden="true">◉</span> Example only. No data leaves this page.</p>
+        <div class="hero-console reveal" role="group" aria-label="Interactive workflow visualization">
+          <div class="console-top"><div><span class="console-led"></span><span>RELAY / WORKFLOW PREVIEW</span></div><span class="console-version">DEMO 01</span></div>
+          <div class="workflow-canvas" id="hero-workflow" data-state="idle">
+            <div class="workflow-node node-message" data-node="message"><span class="node-icon icon-message" aria-hidden="true">↘</span><span class="node-label">CUSTOMER MESSAGE</span><strong>New service enquiry</strong><small>Website · 10:42 AM</small></div>
+            <div class="workflow-connector"><span></span></div>
+            <div class="workflow-node node-ai" data-node="ai"><span class="node-icon icon-ai" aria-hidden="true">✳</span><span class="node-label">AI PROCESSING</span><strong>Intent identified</strong><small>Quote request · high intent</small></div>
+            <div class="workflow-connector"><span></span></div>
+            <div class="workflow-node node-action" data-node="action"><span class="node-icon icon-action" aria-hidden="true">↗</span><span class="node-label">AUTOMATED ACTION</span><strong>Lead record prepared</strong><small>Draft saved for review</small></div>
+            <div class="workflow-connector"><span></span></div>
+            <div class="workflow-node node-dashboard" data-node="dashboard"><span class="node-icon icon-dashboard" aria-hidden="true">▦</span><span class="node-label">BUSINESS DASHBOARD</span><strong>Ready for your team</strong><small>Human approval required</small></div>
           </div>
+          <div class="console-footer"><p id="workflow-status" role="status" aria-live="polite">Example workflow · simulated data only</p><button class="run-workflow" id="run-hero-workflow" type="button"><span class="run-icon" aria-hidden="true">▶</span> Run example</button></div>
         </div>
       </section>
 
-      <section class="project-details wrap section-space">
-        <div class="section-meta"><p class="eyebrow">MADE WITH INTENTION</p><span>02 / PROJECT NOTES</span></div>
-        <div class="details-layout"><div><h2>A concept built<br />to stay grounded.</h2><p>This personal project started with a simple question: how could automation take repetitive work off a small team without taking away its judgment?</p></div><dl class="detail-list"><div><dt>Project type</dt><dd>Independent concept &amp; interface prototype</dd></div><div><dt>Focus</dt><dd>Customer enquiries, workflow design, human review</dd></div><div><dt>Built with</dt><dd>HTML, CSS, and vanilla JavaScript</dd></div><div><dt>Current scope</dt><dd>Static prototype; no external services connected</dd></div></dl></div>
+      <section class="metrics-strip" aria-label="Project status"><div class="metrics-inner"><span class="metric-label">PROJECT STATUS</span><span class="metric-value"><i></i> INDEPENDENT PROTOTYPE</span><span class="metric-separator"></span><span class="metric-label">DATA MODE</span><span class="metric-value"><i class="blue-dot"></i> SIMULATED</span><span class="metric-separator"></span><span class="metric-label">CONTROL</span><span class="metric-value">HUMAN REVIEW</span></div></section>
+
+      <section class="solutions section-wrap section-pad" id="solutions">
+        <div class="section-heading reveal"><div><p class="eyebrow">CAPABILITIES &amp; CONCEPTS</p><h2>Make the everyday<br /><span>work better.</span></h2></div><p>These are the problems I’m exploring through prototypes. Each starts with a real operational need and a deliberately small first step.</p></div>
+        <div class="solution-grid">
+          <article class="solution-card reveal"><span class="card-index">01</span><span class="solution-icon support-icon" aria-hidden="true">◌</span><h3>AI customer support</h3><p>Answer common questions, understand incoming enquiries, and route conversations that need a person.</p><div class="tag-row"><span>FAQ assistant</span><span>Intent routing</span></div></article>
+          <article class="solution-card reveal"><span class="card-index">02</span><span class="solution-icon lead-icon" aria-hidden="true">↗</span><h3>Lead management</h3><p>Capture new interest, organize follow-up, and keep the next action clear for a small team.</p><div class="tag-row"><span>Lead capture</span><span>Follow-up</span></div></article>
+          <article class="solution-card reveal"><span class="card-index">03</span><span class="solution-icon workflow-icon" aria-hidden="true">⌘</span><h3>Workflow automation</h3><p>Reduce repetitive admin by moving information between the tools a business already uses.</p><div class="tag-row"><span>Data sync</span><span>Notifications</span></div></article>
+          <article class="solution-card reveal"><span class="card-index">04</span><span class="solution-icon insight-icon" aria-hidden="true">▥</span><h3>Business intelligence</h3><p>Turn scattered operational data into clear summaries that help people decide what to do next.</p><div class="tag-row"><span>Reporting</span><span>Insights</span></div></article>
+        </div>
+        <p class="section-footnote"><span aria-hidden="true">i</span> Capability areas and prototypes only. No client deployments or business results are claimed.</p>
       </section>
 
-      <section class="closing-band"><div class="closing-inner wrap"><span class="closing-mark" aria-hidden="true">↗</span><div><p class="eyebrow">A PERSONAL PROJECT BY DHYAN RAJ BANGERA</p><h2>Good systems make<br />room for good work.</h2></div><a class="button button-light" href="https://github.com/dhyanrajbangera/relay-automation-prototype" target="_blank" rel="noreferrer">Explore the source <span aria-hidden="true">↗</span></a></div></section>
+      <section class="lab-section" id="projects">
+        <div class="section-wrap section-pad lab-wrap">
+          <div class="section-heading lab-heading reveal"><div><p class="eyebrow">INTERACTIVE PROJECT LAB</p><h2>Ideas you can<br /><span>actually try.</span></h2></div><p>Three small, working prototypes. Every interaction uses simulated data in your browser; none connects to a real business system.</p></div>
+
+          <section class="lab-project chat-project reveal" aria-labelledby="chat-title">
+            <div class="project-intro"><div class="project-count">01 <span>/ 03</span></div><div><p class="project-kicker">CUSTOMER SUPPORT</p><h3 id="chat-title">A calmer first response.</h3><p>Ask the sample assistant a question about a fictional repair shop. It uses a small local FAQ and hands unknown questions back to a person.</p></div></div>
+            <div class="prototype-panel chat-panel">
+              <div class="panel-heading"><div class="business-avatar" aria-hidden="true">N</div><div class="business-meta"><strong>Northstar Repair</strong><span><i></i> Sample business · assistant online</span></div><button class="icon-button" id="reset-chat" type="button" aria-label="Reset conversation" title="Reset conversation">↺</button></div>
+              <div class="chat-messages" id="chat-messages" role="log" aria-live="polite" aria-relevant="additions text"></div>
+              <div class="suggestion-row" aria-label="Try a sample question"><button type="button" data-question="What are your opening hours?">Opening hours</button><button type="button" data-question="How much is a screen repair?">Repair pricing</button><button type="button" data-question="Can I book a repair?">Book a repair</button></div>
+              <form class="chat-form" id="chat-form"><label class="sr-only" for="chat-input">Ask Northstar Repair a question</label><input id="chat-input" name="message" maxlength="240" placeholder="Ask about hours, repairs, or booking…" autocomplete="off" required /><button class="send-button" type="submit" aria-label="Send message">↑</button></form>
+              <p class="panel-disclaimer">Simulated assistant · answers come from a fixed sample FAQ, not an AI service.</p>
+            </div>
+          </section>
+
+          <section class="lab-project leads-project reveal" aria-labelledby="leads-title">
+            <div class="project-intro"><div class="project-count">02 <span>/ 03</span></div><div><p class="project-kicker">LEAD MANAGEMENT</p><h3 id="leads-title">Keep every next step visible.</h3><p>Add and organize sample leads. Search, filter, edit, or update a status. Changes persist in this browser only.</p></div></div>
+            <div class="prototype-panel leads-panel">
+              <div class="dashboard-top"><div><span class="dashboard-label">SAMPLE PIPELINE</span><h4>Lead overview</h4></div><button class="button button-small" id="add-lead-button" type="button"><span aria-hidden="true">＋</span> Add lead</button></div>
+              <div class="stat-grid" aria-label="Lead statistics"><div class="stat-card"><span>Total leads</span><strong id="stat-total">0</strong></div><div class="stat-card"><span>New</span><strong id="stat-new">0</strong></div><div class="stat-card"><span>Qualified</span><strong id="stat-qualified">0</strong></div><div class="stat-card"><span>In progress</span><strong id="stat-progress">0</strong></div></div>
+              <div class="lead-tools"><label class="search-field"><span aria-hidden="true">⌕</span><span class="sr-only">Search leads</span><input id="lead-search" type="search" placeholder="Search name, business, or need" /></label><label class="filter-field"><span class="sr-only">Filter by status</span><select id="lead-filter"><option value="all">All statuses</option><option value="New">New</option><option value="Qualified">Qualified</option><option value="In progress">In progress</option><option value="Contacted">Contacted</option></select></label></div>
+              <div class="lead-table-wrap"><table class="lead-table"><caption class="sr-only">Sample lead pipeline</caption><thead><tr><th scope="col">CONTACT</th><th scope="col">BUSINESS / NEED</th><th scope="col">STATUS</th><th scope="col"><span class="sr-only">Actions</span></th></tr></thead><tbody id="lead-list"></tbody></table><div class="empty-state" id="lead-empty" hidden><span aria-hidden="true">⌕</span><strong>No leads match that view</strong><p>Try a different search, or add a sample lead.</p></div></div>
+              <p class="panel-disclaimer">Sample data is stored in this browser’s local storage. Clear it with “Reset sample data” below.</p><button class="reset-data" id="reset-leads" type="button">Reset sample data</button>
+            </div>
+          </section>
+
+          <section class="lab-project builder-project reveal" aria-labelledby="builder-title">
+            <div class="project-intro"><div class="project-count">03 <span>/ 03</span></div><div><p class="project-kicker">WORKFLOW BUILDER</p><h3 id="builder-title">Design the handoff.</h3><p>Arrange a trigger, condition, and action into a simple workflow. Add or remove stages, then run a simulation and inspect the execution log.</p></div></div>
+            <div class="prototype-panel builder-panel">
+              <div class="builder-top"><div><span class="dashboard-label">VISUAL WORKFLOW</span><strong>New enquiry routing</strong></div><span class="builder-status" id="builder-status"><i></i> Ready</span></div>
+              <div class="builder-canvas"><div class="stage-list" id="stage-list" aria-label="Workflow stages"></div><div class="stage-controls"><label for="stage-type" class="sr-only">Stage type</label><select id="stage-type"><option value="trigger">Trigger</option><option value="condition">Condition</option><option value="action">Action</option></select><button class="button button-small button-outline" id="add-stage" type="button">＋ Add stage</button></div></div>
+              <div class="execution-area"><div class="execution-head"><strong>Execution log</strong><button class="run-workflow-button" id="run-workflow" type="button"><span aria-hidden="true">▶</span> Run simulation</button></div><ol class="execution-log" id="execution-log" aria-live="polite"><li class="log-empty">Run the workflow to see each stage execute.</li></ol></div>
+              <p class="panel-disclaimer">Simulation only · No external triggers, conditions, or actions are connected.</p>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section class="process-section section-wrap section-pad" id="process">
+        <div class="section-heading reveal"><div><p class="eyebrow">HOW I APPROACH THE WORK</p><h2>Start with the<br /><span>actual problem.</span></h2></div><p>Good automation is less about adding AI everywhere and more about making the right task easier, safer, and clearer.</p></div>
+        <div class="process-grid"><article class="process-item reveal"><span>01</span><h3>Understand</h3><p>Identify the repetitive task or operational problem worth solving.</p></article><article class="process-item reveal"><span>02</span><h3>Design</h3><p>Plan the workflow, data handoffs, edge cases, and human checkpoints.</p></article><article class="process-item reveal"><span>03</span><h3>Build</h3><p>Develop a focused solution and verify the important paths.</p></article><article class="process-item reveal"><span>04</span><h3>Improve</h3><p>Review how it works in practice and refine what needs attention.</p></article></div>
+      </section>
+
+      <section class="about-section" id="about"><div class="about-inner section-wrap section-pad"><div class="about-mark reveal" aria-hidden="true"><span>R</span><i></i></div><div class="about-copy reveal"><p class="eyebrow">ABOUT THE DEVELOPER</p><h2>Dhyan Raj<br /><span>Bangera.</span></h2><p>I’m an independent student developer interested in turning practical problems into thoughtful technology. Relay is a place to explore AI, automation engineering, software development, and the systems behind them.</p><p>My interests also include electronics and embedded systems. I like building things, understanding how they work, and making the next version more useful.</p><div class="about-links"><a href="https://github.com/dhyanrajbangera" target="_blank" rel="noreferrer">GitHub profile <span aria-hidden="true">↗</span></a><a href="https://dhyanrajbangera.github.io" target="_blank" rel="noreferrer">Portfolio <span aria-hidden="true">↗</span></a></div></div></div></section>
+
+      <section class="contact-section section-wrap section-pad" id="contact"><div class="contact-copy reveal"><p class="eyebrow">HAVE A PROBLEM WORTH AUTOMATING?</p><h2>Let’s think it<br /><span>through.</span></h2><p>Share a little context. The form will prepare an email draft in your email app so you can review it before sending.</p><div class="contact-note"><span aria-hidden="true">↳</span><p>Email is configured in <code>js/config.js</code>. Until a real address is added, the form will clearly explain what is missing.</p></div></div>
+        <form class="contact-form reveal" id="contact-form" novalidate>
+          <div class="form-row"><div class="field"><label for="contact-name">Name <span>*</span></label><input id="contact-name" name="name" autocomplete="name" minlength="2" required placeholder="Your name" /><small class="field-error" id="name-error"></small></div><div class="field"><label for="contact-email">Email <span>*</span></label><input id="contact-email" name="email" type="email" autocomplete="email" required placeholder="you@example.com" /><small class="field-error" id="email-error"></small></div></div>
+          <div class="field"><label for="contact-business">Business or project</label><input id="contact-business" name="business" autocomplete="organization" placeholder="What should I call it?" /></div>
+          <div class="field"><label for="contact-need">What needs to be automated? <span>*</span></label><select id="contact-need" name="need" required><option value="" selected disabled>Select a focus area</option><option>Customer support</option><option>Lead management</option><option>Workflow automation</option><option>Reporting and insights</option><option>Something else</option></select><small class="field-error" id="need-error"></small></div>
+          <div class="field"><label for="contact-message">A little more context <span>*</span></label><textarea id="contact-message" name="message" rows="4" minlength="10" required placeholder="What happens today, and what would you like to make easier?"></textarea><small class="field-error" id="message-error"></small></div>
+          <button class="button button-primary submit-button" type="submit">Prepare email draft <span aria-hidden="true">↗</span></button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite">Required fields are marked with an asterisk. This form does not send data to a server.</p>
+          <pre class="contact-draft" id="contact-draft" hidden></pre>
+          <button class="copy-draft" id="copy-draft" type="button" hidden>Copy message</button>
+        </form>
+      </section>
     </main>
 
-    <footer class="site-footer"><a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">↗</span> relay<span class="brand-period">.</span></a><span>Independent project · Built by Dhyan Raj Bangera</span><a href="#top">Back to top ↑</a></footer>
-    <script src="script.js"></script>
+    <dialog class="lead-dialog" id="lead-dialog" aria-labelledby="lead-dialog-title">
+      <div class="dialog-heading"><div><p class="eyebrow">SAMPLE PIPELINE</p><h2 id="lead-dialog-title">Add a lead</h2></div><button class="dialog-close" id="close-lead-dialog" type="button" aria-label="Close dialog">×</button></div>
+      <form class="lead-editor" id="lead-editor">
+        <input type="hidden" id="lead-id" name="id" />
+        <div class="field"><label for="lead-name">Contact name <span>*</span></label><input id="lead-name" name="name" required minlength="2" autocomplete="off" /></div>
+        <div class="field"><label for="lead-email">Email <span>*</span></label><input id="lead-email" name="email" required type="email" autocomplete="off" /></div>
+        <div class="field"><label for="lead-business">Business</label><input id="lead-business" name="business" autocomplete="off" /></div>
+        <div class="field"><label for="lead-need">Need</label><input id="lead-need" name="need" autocomplete="off" /></div>
+        <div class="field"><label for="lead-status">Status</label><select id="lead-status" name="status"><option>New</option><option>Qualified</option><option>In progress</option><option>Contacted</option></select></div>
+        <div class="dialog-actions"><button class="button button-quiet" id="cancel-lead" type="button">Cancel</button><button class="button button-primary" type="submit">Save lead</button></div>
+      </form>
+    </dialog>
+
+    <footer class="site-footer"><a class="brand" href="#home"><span class="brand-symbol" aria-hidden="true">R</span><span>RELAY<span class="brand-period">.</span></span></a><span>Independent project by Dhyan Raj Bangera</span><a href="#home">Back to top ↑</a></footer>
+    <script type="module" src="js/main.js"></script>
   </body>
 </html>

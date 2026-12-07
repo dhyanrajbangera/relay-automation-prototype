@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#171a24"/><stop offset="1" stop-color="#0f1015"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#5269b3" stop-opacity=".32"/><stop offset="1" stop-color="#5269b3" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <ellipse cx="964" cy="170" rx="390" ry="290" fill="url(#glow)"/>
+  <g transform="translate(80 75)"><rect width="42" height="42" rx="10" fill="#20283b" stroke="#667dcb"/><path d="M13 30V12h9a6 6 0 0 1 1.4 11.8L29 30m-10-7 10 7" fill="none" stroke="#c5d1ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"/><text x="58" y="29" fill="#f3f4f8" font-family="Arial,sans-serif" font-size="21" font-weight="700" letter-spacing="4">RELAY</text><circle cx="132" cy="26" r="3" fill="#9ab2ff"/></g>
+  <text x="80" y="250" fill="#aabaff" font-family="Arial,sans-serif" font-size="16" letter-spacing="4">INDEPENDENT AUTOMATION ENGINEERING</text>
+  <text x="80" y="340" fill="#f3f4f8" font-family="Arial,sans-serif" font-size="63" font-weight="600" letter-spacing="-2">Less repetitive work.</text>
+  <text x="80" y="416" fill="#9ab2ff" font-family="Arial,sans-serif" font-size="63" font-weight="600" letter-spacing="-2">More room to grow.</text>
+  <text x="82" y="486" fill="#a1a5b2" font-family="Arial,sans-serif" font-size="20">Practical AI prototypes for customer support, leads, and workflows.</text>
+  <g transform="translate(82 548)" fill="none" stroke="#5c6380"><rect width="1036" height="1"/><path d="M0 30h235m15 0h235m15 0h235m15 0h286"/></g>
+  <text x="82" y="602" fill="#818696" font-family="Arial,sans-serif" font-size="15">DHYAN RAJ BANGERA · PERSONAL PROJECT</text>
+</svg>

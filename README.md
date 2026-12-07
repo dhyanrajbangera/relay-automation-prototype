@@ -1,39 +1,63 @@
-# Relay
+# RELAY
 
-**A personal concept project by Dhyan Raj Bangera.**
+**Independent AI automation and workflow engineering project by Dhyan Raj Bangera.**
 
-Relay explores a simple question: how can automation reduce repetitive work for independent service businesses while keeping people in control?
+Relay explores practical ways to reduce repetitive work for local businesses while keeping people in control. The site presents capability concepts and three browser-based prototypes. It does not claim client deployments, revenue, or measured business outcomes.
 
-This repository contains a responsive landing page and a small browser-based workflow prototype. It is an independent portfolio project, not a live agency or connected automation service.
+## Project lab
 
-## Preview locally
+### Customer support prototype
 
-Open `index.html` in a browser. The project uses plain HTML, CSS, and JavaScript, so it has no build step or package dependencies.
+A small chat interface for a fictional repair shop. It matches common questions against a fixed local sample FAQ, keeps conversation history for the current page session, and routes unknown questions to a human. It does not use an AI model or a network service.
 
-## Interactive prototype
+### Lead management prototype
 
-In the demo section, choose a sample customer enquiry to see an example response prepared for human review. The interaction runs entirely in the browser. It does not call an AI model, transmit or store data, send messages, or connect to third-party tools.
+Add, edit, search, filter, update, and remove fictional leads. The pipeline statistics update with the records. State persists in browser `localStorage` and stays on the current device. Use **Reset sample data** to return to the starter set.
 
-## Project structure
+### Workflow builder prototype
 
-- `index.html` — page content, metadata, and semantic structure
-- `styles.css` — responsive design, motion preferences, and focus states
-- `script.js` — sample reply interaction and mobile navigation
-- `favicon.svg` — lightweight Relay mark
+Arrange trigger, condition, and action stages; add, remove, or reorder them; then run a timed simulation with per-stage status and logs. No external trigger or business service is connected.
 
-## Design principles
+The hero workflow visualization is also interactive. All examples use simulated data. Do not enter real customer information.
 
-- Start with one repetitive task and a clear outcome.
-- Keep the customer's context visible during handoffs.
-- Require human review before a response is sent.
-- Make the boundaries of the prototype clear.
+## Run locally
 
-## Possible next steps
+The project has no package dependencies or build step. Serve the repository root with any static HTTP server. For example:
 
-- Add a short case study showing a real workflow map.
-- Connect a sample automation to a sandbox service.
-- Add a privacy-conscious backend only if the project needs real submissions.
+```powershell
+python -m http.server 8000
+```
+
+Then open `http://localhost:8000`. Serving over HTTP is needed for JavaScript modules; opening the HTML directly with `file://` may block them.
+
+## Contact form configuration
+
+The contact form validates the fields and prepares a message locally. It never submits to a server. Set `CONTACT_EMAIL` in `js/config.js` to an inbox you control to open a prefilled email draft. Visitors must review and send the draft in their own email app. If no address is configured, the page offers a copyable draft and clearly says nothing was sent.
+
+## Deploy to GitHub Pages
+
+This is a root-relative static site with no build step. In the repository, open **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/(root)`, then save. GitHub Pages will serve `index.html`; `404.html` provides the not-found page.
+
+Expected project URL: <https://dhyanrajbangera.github.io/relay-automation-prototype/>.
+
+## Structure
+
+- `index.html` — semantic page structure, metadata, and prototype controls
+- `styles.css` — responsive dark theme, focus states, reduced-motion handling, and component styles
+- `js/main.js` — navigation and progressive section reveals
+- `js/hero-workflow.js` — interactive hero workflow preview
+- `js/chat.js` — local sample FAQ chat
+- `js/leads.js` — lead management and local persistence
+- `js/workflow-builder.js` — editable workflow stages and execution simulation
+- `js/contact.js` and `js/config.js` — validation and configurable email-draft behavior
+- `favicon.svg` and `social-preview.svg` — project identity assets
+- `404.html` — GitHub Pages not-found page
+- `.nojekyll` — serve the static project without Jekyll processing
+
+## Privacy and scope
+
+No analytics, external APIs, backend, or real business integrations are used. Lead samples are fictional and stored only in local browser storage. The support and workflow prototypes use deterministic local examples.
 
 ## License
 
-No license has been added yet. All rights are reserved unless a license is added to this repository.
+No license is included. The repository is public, but no reuse rights are granted unless a license is added.
