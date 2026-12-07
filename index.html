@@ -3,70 +3,103 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#f4f3ed" />
-    <meta name="description" content="Practical automations for independent businesses. Reply to leads faster, spend less time on admin, and keep the personal touch." />
-    <title>Relay — More time for the work that matters</title>
+    <meta name="theme-color" content="#f4f4ef" />
+    <meta name="description" content="Relay is a personal concept project by Dhyan Raj Bangera exploring thoughtful automation for independent service businesses." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Relay — Thoughtful automation for small teams" />
+    <meta property="og:description" content="A personal project exploring how simple automations can give independent businesses more room for good work." />
+    <title>Relay — Thoughtful automation for small teams</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
-      <a class="brand" href="#top" aria-label="Relay home"><span class="brand-mark" aria-hidden="true">↗</span> relay<span class="brand-period">.</span></a>
-      <nav aria-label="Main navigation">
-        <a href="#how">How it works</a>
-        <a href="#solutions">What we automate</a>
-        <a class="nav-cta" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
+      <div class="header-inner">
+        <a class="brand" href="#top" aria-label="Relay home"><span class="brand-mark" aria-hidden="true">↗</span> relay<span class="brand-period">.</span></a>
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="#approach">Approach</a>
+          <a href="#demo">Interactive demo</a>
+          <a class="nav-link" href="https://github.com/dhyanrajbangera/relay-local-automation-agency" target="_blank" rel="noreferrer">View source <span aria-hidden="true">↗</span></a>
+        </nav>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation"><span></span><span></span></button>
+      </div>
+      <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+        <a href="#approach">Approach</a><a href="#demo">Interactive demo</a><a href="https://github.com/dhyanrajbangera/relay-local-automation-agency" target="_blank" rel="noreferrer">View source ↗</a>
       </nav>
     </header>
 
-    <main id="top">
-      <section class="hero wrap">
+    <main id="main">
+      <section class="hero wrap" id="top">
         <div class="hero-copy">
-          <p class="eyebrow"><span class="status-dot"></span> AUTOMATION FOR INDEPENDENT BUSINESS</p>
-          <h1>Less busywork.<br /><span>More good work.</span></h1>
-          <p class="hero-lede">You started a business to do what you’re great at. We connect the tools you already use so the follow-ups, forms, and handoffs take care of themselves.</p>
-          <div class="hero-actions"><a class="button button-dark" href="#contact">Find your first quick win <span aria-hidden="true">↗</span></a><span class="micro-note">A real conversation. No jargon or pressure.</span></div>
-          <div class="proof-line"><div class="avatar-stack" aria-hidden="true"><span>J</span><span>M</span><span>A</span></div><span>Built around your team, your tools, and your customers.</span></div>
+          <p class="eyebrow"><span class="eyebrow-line"></span> A PERSONAL PROJECT BY DHYAN RAJ BANGERA</p>
+          <h1>Good service,<br /><span>without the busywork.</span></h1>
+          <p class="hero-lede">Relay is a concept for making the small, repeatable tasks around customer service feel a little easier. Fewer missed enquiries. Less copy and paste. People still in control.</p>
+          <div class="hero-actions"><a class="button button-dark" href="#demo">Try the interactive demo <span aria-hidden="true">↓</span></a><a class="text-link" href="#approach">Explore the idea <span aria-hidden="true">↗</span></a></div>
+          <div class="project-note"><span class="note-dot"></span><span>Independent portfolio project <span class="note-divider">·</span> Prototype, not a live service</span></div>
         </div>
-        <div class="hero-art" aria-label="Illustration of an incoming customer enquiry being routed to a team">
-          <div class="art-label">A BETTER WAY TO FOLLOW UP <span>01 — 03</span></div>
-          <div class="flow-card inquiry"><span class="card-icon icon-sun">✳</span><div><span class="card-kicker">NEW ENQUIRY</span><strong>“Are you free this Friday?”</strong><small>Website · just now</small></div><span class="pulse"></span></div>
-          <div class="flow-connector"><span></span><span></span><span></span></div>
-          <div class="flow-card route"><span class="card-icon icon-blue">↗</span><div><span class="card-kicker">RELAY ROUTES IT</span><strong>Availability checked</strong><small>Calendar + booking tool</small></div><span class="check">✓</span></div>
-          <div class="flow-connector short"><span></span><span></span></div>
-          <div class="flow-card reply"><span class="card-icon icon-green">✦</span><div><span class="card-kicker">READY FOR YOUR REVIEW</span><strong>Helpful reply, drafted</strong><small>Your voice. Your approval.</small></div><span class="check">✓</span></div>
-          <div class="art-stamp"><span>MADE FOR<br />REAL LIFE</span><span class="stamp-star">✳</span></div>
-          <div class="art-caption">A little less chasing.<br />A lot more breathing room.</div>
+        <div class="hero-visual" aria-label="Illustration showing a customer enquiry moving through a review-first workflow">
+          <div class="visual-header"><span>THE RELAY LOOP</span><span>01 — 03</span></div>
+          <div class="flow-card inquiry"><span class="card-icon icon-sun" aria-hidden="true">✳</span><div><span class="card-kicker">INCOMING ENQUIRY</span><strong>“Could I book for Friday?”</strong><small>Website form · just now</small></div><span class="pulse" aria-hidden="true"></span></div>
+          <div class="flow-line"><span></span></div>
+          <div class="flow-card route"><span class="card-icon icon-blue" aria-hidden="true">↗</span><div><span class="card-kicker">ROUTED FOR CONTEXT</span><strong>Availability checked</strong><small>Calendar · business rules</small></div><span class="check" aria-hidden="true">✓</span></div>
+          <div class="flow-line flow-line-short"><span></span></div>
+          <div class="flow-card reply"><span class="card-icon icon-green" aria-hidden="true">✦</span><div><span class="card-kicker">HUMAN REVIEW</span><strong>Reply ready to approve</strong><small>Nothing sent without a person</small></div><span class="review-pill">REVIEW</span></div>
+          <div class="visual-orbit" aria-hidden="true"></div>
+          <div class="visual-caption"><span class="caption-star">✳</span> Useful by design.<br />Human by default.</div>
         </div>
       </section>
 
-      <section class="ticker" aria-label="Services"><div class="ticker-inner"><span>LEADS THAT DON’T GO COLD</span><i>✳</i><span>ADMIN THAT DOESN’T PILE UP</span><i>✳</i><span>HUMANS STILL IN THE LOOP</span><i>✳</i><span>LEADS THAT DON’T GO COLD</span><i>✳</i></div></section>
+      <div class="signal-bar" aria-label="Project principles"><div class="signal-inner"><span>START WITH A REAL BOTTLENECK</span><i aria-hidden="true">✳</i><span>CONNECT THE TOOLS YOU HAVE</span><i aria-hidden="true">✳</i><span>KEEP A HUMAN IN CONTROL</span><i aria-hidden="true">✳</i><span>START WITH A REAL BOTTLENECK</span></div></div>
 
-      <section class="intro wrap" id="solutions">
-        <div class="section-side"><p class="eyebrow">THE LITTLE THINGS ADD UP</p><span class="section-index">01 / WHAT WE FIX</span></div>
-        <div class="intro-main"><h2>Great service shouldn’t<br />depend on your inbox.</h2><p>When enquiries slip through and admin eats the afternoon, the answer isn’t another complicated platform. It’s a few thoughtful connections that give you time back.</p></div>
+      <section class="approach wrap section-space" id="approach">
+        <div class="section-meta"><p class="eyebrow">THE IDEA</p><span>01 / APPROACH</span></div>
+        <div class="approach-content"><h2>Small teams need<br />breathing room, not<br />another dashboard.</h2><p class="section-intro">The best first automation is usually quiet: a useful follow-up, a clean handoff, or one less task to repeat. Relay explores how to make that feel practical, transparent, and easy to trust.</p></div>
       </section>
 
-      <section class="solutions wrap">
-        <article class="solution-card card-lime"><div class="solution-top"><span>01</span><span class="solution-icon">↗</span></div><h3>Catch every<br />good lead.</h3><p>Capture enquiries from your site, social, or phone and get a timely, personal follow-up moving.</p><div class="tags"><span>Lead capture</span><span>Fast follow-up</span><span>Booking</span></div></article>
-        <article class="solution-card card-paper"><div class="solution-top"><span>02</span><span class="solution-icon">⌘</span></div><h3>Make admin<br />feel lighter.</h3><p>Connect the forms, calendar, and customer records you already have. No copy-paste relay race.</p><div class="tags"><span>Forms</span><span>Scheduling</span><span>Data handoff</span></div></article>
-        <article class="solution-card card-ink"><div class="solution-top"><span>03</span><span class="solution-icon">✳</span></div><h3>Keep people<br />in the loop.</h3><p>Use chatbots and smart workflows for the routine questions, with a clear handoff when a person is needed.</p><div class="tags"><span>Chatbots</span><span>Team alerts</span><span>Human handoff</span></div></article>
+      <section class="principles wrap" aria-label="Relay project principles">
+        <article class="principle-card principle-lime"><div class="principle-top"><span>01 / CAPTURE</span><span class="principle-icon" aria-hidden="true">↗</span></div><h3>Catch the<br />right details.</h3><p>Gather what the team needs from the first enquiry, then put it where someone can act on it.</p><div class="chip-row"><span>Forms</span><span>Lead routing</span><span>Bookings</span></div></article>
+        <article class="principle-card principle-stone"><div class="principle-top"><span>02 / CONNECT</span><span class="principle-icon" aria-hidden="true">⌘</span></div><h3>Make tools<br />work together.</h3><p>Move information between a form, calendar, and customer record without adding another place to check.</p><div class="chip-row"><span>Calendar</span><span>CRM</span><span>Workflows</span></div></article>
+        <article class="principle-card principle-ink"><div class="principle-top"><span>03 / REVIEW</span><span class="principle-icon" aria-hidden="true">✳</span></div><h3>Keep people<br />in the loop.</h3><p>Automate the routine steps. Give the team context, a clear next action, and the final say.</p><div class="chip-row"><span>Human review</span><span>Clear handoff</span></div></article>
       </section>
 
-      <section class="how wrap" id="how">
-        <div class="how-heading"><div><p class="eyebrow">SMALL START. USEFUL CHANGE.</p><h2>Simple from<br />the first call.</h2></div><p>No big software rollout. We start with one annoying, repeated task and make sure the fix fits the way your business actually works.</p></div>
-        <div class="steps"><article><span class="step-number">01</span><div><h3>Show us the snag</h3><p>Tell us what keeps getting missed, repeated, or stuck.</p></div><span class="step-arrow">↘</span></article><article><span class="step-number">02</span><div><h3>Pick a practical first fix</h3><p>We map the workflow and agree on a clear scope before we build.</p></div><span class="step-arrow">↘</span></article><article><span class="step-number">03</span><div><h3>Launch, learn, improve</h3><p>We set it up, walk your team through it, and stay close after launch.</p></div><span class="step-arrow">↗</span></article></div>
+      <section class="workflow wrap section-space">
+        <div class="workflow-heading"><div><p class="eyebrow">A BETTER DEFAULT</p><h2>Automation<br />with a handrail.</h2></div><p>Useful systems should make it easier to do the right thing, even when the day gets busy.</p></div>
+        <div class="workflow-steps"><article><span class="step-number">01</span><div><h3>Listen for the snag</h3><p>Find one task that is repeated, delayed, or easy to lose.</p></div><span class="step-mark" aria-hidden="true">↘</span></article><article><span class="step-number">02</span><div><h3>Map the smallest fix</h3><p>Keep the existing tools and agree where a person needs to review.</p></div><span class="step-mark" aria-hidden="true">↘</span></article><article><span class="step-number">03</span><div><h3>Make the handoff clear</h3><p>Show what happened, what needs attention, and what can wait.</p></div><span class="step-mark" aria-hidden="true">↗</span></article></div>
       </section>
 
-      <section class="quote-band"><div class="quote-inner wrap"><span class="quote-mark">“</span><blockquote>The best automation is the one your team barely has to think about.</blockquote><span class="quote-note">Practical tools. A personal touch.<br />Always a human you can reach.</span></div></section>
-
-      <section class="contact wrap" id="contact"><div class="contact-copy"><p class="eyebrow">YOUR NEXT HOUR BACK STARTS HERE</p><h2>What’s the task<br />you’re tired of?</h2><p>Tell us a little about it. We’ll reply with a couple of questions and an honest take on whether automation can help.</p><div class="contact-aside"><span class="contact-aside-icon">↳</span><span>Not sure where to start?<br /><strong>That’s a good place to start.</strong></span></div></div>
-        <form id="contact-form" class="contact-form"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" placeholder="Sam Rivera" required /><label for="business">Business name</label><input id="business" name="business" autocomplete="organization" placeholder="The name on your door" /><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" placeholder="sam@yourbusiness.com" required /><label for="snag">What’s taking up too much time?</label><textarea id="snag" name="snag" rows="3" placeholder="A sentence or two is plenty…" required></textarea><button class="button button-lime" type="submit">Tell us about it <span aria-hidden="true">↗</span></button><p class="form-note" id="form-note">Your email app will open with a draft. You can review it before sending.</p></form>
+      <section class="demo-section" id="demo">
+        <div class="demo-grid wrap">
+          <div class="demo-copy"><p class="eyebrow">A SMALL, WORKING PROTOTYPE</p><h2>See the handoff<br />before it happens.</h2><p>Choose a sample enquiry and Relay will show a first-draft reply for a person to review. The demo runs in your browser. It does not use AI, send messages, or save what you select.</p><div class="demo-caption"><span class="demo-caption-icon" aria-hidden="true">✳</span><span>Made to demonstrate the idea,<br /><strong>not to pretend it is a live integration.</strong></span></div></div>
+          <div class="demo-panel">
+            <div class="panel-top"><div class="panel-brand"><span class="panel-brand-mark" aria-hidden="true">↗</span><span>RELAY / DEMO</span></div><span class="local-badge"><span></span> LOCAL ONLY</span></div>
+            <form id="demo-form" class="demo-form">
+              <label for="scenario">Choose an example enquiry</label>
+              <select id="scenario" name="scenario"><option value="booking">A customer wants to book a service</option><option value="quote">A new lead asks for a quote</option><option value="hours">A customer asks about opening hours</option></select>
+              <button class="button button-lime" type="submit">Draft a sample reply <span aria-hidden="true">↗</span></button>
+            </form>
+            <div class="reply-preview" id="reply-preview" aria-live="polite" aria-atomic="true" hidden>
+              <div class="preview-heading"><span class="preview-check" aria-hidden="true">✓</span><div><span class="card-kicker">DRAFT READY FOR REVIEW</span><strong id="reply-title">A booking enquiry</strong></div><span class="draft-badge">DRAFT</span></div>
+              <p id="reply-copy"></p>
+              <div class="review-footer"><span>Next step</span><strong>Check details, then approve or edit</strong></div>
+            </div>
+            <p class="privacy-note"><span aria-hidden="true">◉</span> Example only. No data leaves this page.</p>
+          </div>
+        </div>
       </section>
+
+      <section class="project-details wrap section-space">
+        <div class="section-meta"><p class="eyebrow">MADE WITH INTENTION</p><span>02 / PROJECT NOTES</span></div>
+        <div class="details-layout"><div><h2>A concept built<br />to stay grounded.</h2><p>This personal project started with a simple question: how could automation take repetitive work off a small team without taking away its judgment?</p></div><dl class="detail-list"><div><dt>Project type</dt><dd>Independent concept &amp; interface prototype</dd></div><div><dt>Focus</dt><dd>Customer enquiries, workflow design, human review</dd></div><div><dt>Built with</dt><dd>HTML, CSS, and vanilla JavaScript</dd></div><div><dt>Current scope</dt><dd>Static prototype; no external services connected</dd></div></dl></div>
+      </section>
+
+      <section class="closing-band"><div class="closing-inner wrap"><span class="closing-mark" aria-hidden="true">↗</span><div><p class="eyebrow">A PERSONAL PROJECT BY DHYAN RAJ BANGERA</p><h2>Good systems make<br />room for good work.</h2></div><a class="button button-light" href="https://github.com/dhyanrajbangera/relay-local-automation-agency" target="_blank" rel="noreferrer">Explore the source <span aria-hidden="true">↗</span></a></div></section>
     </main>
-    <footer class="site-footer"><a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">↗</span> relay<span class="brand-period">.</span></a><span>Good systems make room for good work.</span><a href="#top">Back to top ↑</a></footer>
+
+    <footer class="site-footer"><a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">↗</span> relay<span class="brand-period">.</span></a><span>Independent project · Built by Dhyan Raj Bangera</span><a href="#top">Back to top ↑</a></footer>
     <script src="script.js"></script>
   </body>
 </html>
